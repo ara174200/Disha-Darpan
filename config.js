@@ -2,8 +2,8 @@
 window.DD = {
   version: "0.1.0",
   windows: {
-    url: "",            // e.g. https://github.com/YOU/disha-darpan/releases/download/v0.1.0/DishaDarpan-Setup.exe
-    size: "",           // e.g. "180 MB"
+    url: "https://github.com/ara174200/Disha-Darpan/releases/download/v0.1.0/DishaDarpan.exe",           
+    size: "63.8 MB",           // e.g. "180 MB"
     sha256: ""          // optional: paste the SHA-256 of the file
   },
   android: {
