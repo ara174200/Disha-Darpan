@@ -4,7 +4,7 @@ window.DD = {
   windows: {
     url: "https://github.com/ara174200/Disha-Darpan/releases/download/v0.1.0/DishaDarpan.exe",           
     size: "63.8 MB",           // e.g. "180 MB"
-    sha256: "sha256:5a8713ff8b16ccfaee423074fa8410a96e2128497add51426501dae9618ddec5"          // optional: paste the SHA-256 of the file
+    sha256: "sha256:62c890a3c57070d09aa5ea5b6f1e7deef6fe42600e00c6c041eaf2899505aeac"          // optional: paste the SHA-256 of the file
   },
   android: {
     url: "",            // leave empty until the APK is ready: the button shows "Coming soon"
