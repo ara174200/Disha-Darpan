@@ -11,6 +11,6 @@ window.DD = {
     size: "",
     sha256: ""
   },
-  familyPage: "",       // e.g. https://YOU.github.io/disha-darpan-family/
-  contactEmail: ""      // optional
+  familyPage: "https://ara174200.github.io/disha-darpan-family/",       // e.g. https://YOU.github.io/disha-darpan-family/
+  contactEmail: "aarav155211@gmail.com"      // optional
 };
